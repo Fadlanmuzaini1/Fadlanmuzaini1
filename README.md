@@ -18,7 +18,7 @@ network engineering, and software development.
 
 - **Operating Systems:** Linux, Windows
 - **Networking:** MikroTik, TCP/IP, Wi-Fi Installation
-- **Development:** Java, JavaScript
+- **Development:** Java, JavaScript, Python
 - **Server:** Linux Server, Minecraft Server Administration
 
 ## Featured Projects
